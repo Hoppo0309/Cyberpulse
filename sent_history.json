@@ -1,10 +1,4 @@
 [
-  "The420 Cyber News India:https://the420.in/nvidia-ceo-jensen-huang-acknowledges-chip-smuggling-into-china-during-us-senate-hearing/",
-  "The Register Security:https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385",
-  "The420 Cyber News India:https://the420.in/meta-faces-potential-eu-fine-over-facebook-instagram-scam-advertisements/",
-  "The420 Cyber News India:https://the420.in/azalea-data-breach-exposes-personal-information-of-87000-investors-in-singapore/",
-  "The420 Cyber News India:https://the420.in/uob-kay-hian-data-breach-may-expose-details-of-85000-clients-in-singapore/",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/the-good-chocolate/",
   "SecurityWeek:https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
   "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
   "Cloudflare Security:https://blog.cloudflare.com/project-quantum-leap/",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
   "The Hacker News:https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
   "The Register Security:https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
-  "The Hacker News:https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
+  "The Hacker News:https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+  "The Register Security:https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
+  "The Register Security:https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+  "The Register Security:https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33582"
 ]
