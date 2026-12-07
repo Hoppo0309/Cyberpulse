@@ -1,10 +1,4 @@
 [
-  "SecurityWeek:https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-  "Cloudflare Security:https://blog.cloudflare.com/project-quantum-leap/",
-  "The Hacker News:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33556",
   "The Register Security:https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
   "The Hacker News:https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
   "The Hacker News:https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
@@ -498,5 +492,11 @@
   "The Register Security:https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
   "The Register Security:https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
   "The Register Security:https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33582"
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33582",
+  "The Register Security:https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385",
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/the-good-chocolate/",
+  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
+  "SecurityWeek:https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+  "SecurityWeek:https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/"
 ]
