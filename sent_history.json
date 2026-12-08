@@ -1,10 +1,4 @@
 [
-  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-  "The Register Security:https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
-  "Security Affairs:https://securityaffairs.com/204669/hacking/u-s-cisa-adds-acronis-backup-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
-  "The Hacker News:https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-  "Dark Reading:https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
   "The Register Security:https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33562",
   "Cisco Talos Threat Intel:https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
@@ -498,5 +492,11 @@
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+  "SecurityWeek:https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "The Register Security:https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353"
 ]
