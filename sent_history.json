@@ -1,10 +1,4 @@
 [
-  "GBHackers InfoSec:https://gbhackers.com/doordash-confirms-data-breach-2/",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-  "The Hacker News:https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-  "Dark Reading:https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-  "GBHackers InfoSec:https://gbhackers.com/google-chrome-to-display-warnings-older-https-certificates/",
-  "The Hacker News:https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
   "Dark Reading:https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
   "The Register Security:https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
   "Security Affairs:https://securityaffairs.com/204669/hacking/u-s-cisa-adds-acronis-backup-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
@@ -498,5 +492,11 @@
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/",
   "The420 Cyber News India:https://the420.in/ed-arrests-accused-in-rs-200-crore-csr-fund-diversion-and-recycling-racket/",
   "Dark Reading:https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-  "SecurityWeek:https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/"
+  "SecurityWeek:https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
 ]
