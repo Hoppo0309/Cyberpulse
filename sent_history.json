@@ -1,10 +1,4 @@
 [
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/03/crushmft-27-released/",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33574",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/03/freebsd-foundation-secure-boot/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/03/devai-blast-radius/",
-  "The Hacker News:https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33546",
   "The420 Cyber News India:https://the420.in/delhi-cybercrime-arrests-fraud-losses/",
   "The420 Cyber News India:https://the420.in/ai-encryption-threat-nsa-security-warning/",
@@ -498,5 +492,11 @@
   "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
   "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
   "The Register Security:https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33568"
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33568",
+  "The420 Cyber News India:https://the420.in/malicious-apk-files-and-screen-sharing-cost-84-year-old-pune-resident-rs-13-50-lakh/",
+  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+  "The Register Security:https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33572"
 ]
