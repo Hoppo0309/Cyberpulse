@@ -1,5 +1,4 @@
 [
-  "The420 Cyber News India:https://the420.in/paramount-faces-class-action-lawsuit-over-alleged-5-9-terabyte-data-breach/",
   "The Hacker News:https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
   "The Hacker News:https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
   "The Register Security:https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391",
@@ -498,5 +497,6 @@
   "The Register Security:https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33588",
   "Dark Reading:https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/"
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem"
 ]
