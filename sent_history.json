@@ -1,10 +1,4 @@
 [
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33566",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33564",
-  "The420 Cyber News India:https://the420.in/rpf-busts-interstate-racket-booking-tatkal-tickets-in-punjab-and-printing-fakes-in-lucknow/",
-  "The420 Cyber News India:https://the420.in/unnao-police-bust-indian-oil-pipeline-diesel-theft-gang-seize-3500-litres-fuel/",
-  "The420 Cyber News India:https://the420.in/lucknow-municipal-corporation-faces-%e2%82%b92-crore-dues-from-parking-contractor-tender-security-deposit-reduced-from-50-to-10/",
-  "The420 Cyber News India:https://the420.in/senior-resident-doctor-at-lohia-hospital-accuses-man-of-recording-private-footage-and-extortion/",
   "The420 Cyber News India:https://the420.in/gorakhpur-cyber-police-bust-otp-hacking-gang-arrest-one-suspect/",
   "The420 Cyber News India:https://the420.in/mirzapur-police-arrest-two-accomplices-in-super-tet-electronic-cheating-case/",
   "The420 Cyber News India:https://the420.in/eou-arrests-dallas-e-com-director-ravi-chaudhary-in-%e2%82%b93000-crore-franchise-fraud/",
@@ -498,5 +492,11 @@
   "Security Affairs:https://securityaffairs.com/205069/hacking/iis2bleed-how-an-http-2-crash-in-windows-became-remote-code-execution-on-iis.html",
   "GBHackers InfoSec:https://gbhackers.com/anthropic-expands-claude-ai-cyber-safeguards/",
   "The420 Cyber News India:https://the420.in/cbi-coordinates-return-of-gujarat-visa-fraud-fugitive-priyankbhai-barot-from-thailand/",
-  "SecurityWeek:https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"
+  "SecurityWeek:https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+  "The420 Cyber News India:https://the420.in/up-orders-inquiry-into-alleged-overcharging-for-home-guard-uniform-kits/",
+  "The420 Cyber News India:https://the420.in/ed-sai-prakash-ponzi-scheme-attachment/",
+  "GBHackers InfoSec:https://gbhackers.com/kubernetes-vulnerabilities-2/",
+  "The Hacker News:https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+  "The Hacker News:https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+  "SecurityWeek:https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
 ]
