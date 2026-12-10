@@ -1,10 +1,4 @@
 [
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released/",
-  "Dark Reading:https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-  "The420 Cyber News India:https://the420.in/hackers-steal-chilean-firms-payment-certificate-attempt-%e2%82%b92-4-crore-fraud-in-49-fake-transactions/",
-  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-  "The420 Cyber News India:https://the420.in/illegal-telephone-exchange-trial-sc-blocks-court-witness-plea-for-two-investigators/",
-  "The420 Cyber News India:https://the420.in/founders-of-once-1-1-billion-whiskey-brand-arrested-over-alleged-rs-2250-crore-fraud/",
   "The420 Cyber News India:https://the420.in/karnataka-police-bust-fake-sim-card-racket-in-tumakuru-seize-426-sims-and-arrest-three/",
   "The420 Cyber News India:https://the420.in/neighbors-siphon-off-rs-4-20-lakh-in-17-upi-transfers-without-triggering-sms-alerts/",
   "Dark Reading:https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
@@ -498,5 +492,11 @@
   "Dark Reading:https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
   "Dark Reading:https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33584",
-  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk"
+  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+  "Dark Reading:https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+  "The Register Security:https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
+  "The Register Security:https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33582",
+  "The Register Security:https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941"
 ]
