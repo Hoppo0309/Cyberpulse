@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-  "The Hacker News:https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
-  "SecurityWeek:https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
   "The420 Cyber News India:https://the420.in/cyberattack-derails-japans-biggest-ipo-of-2026-after-thousands-of-confidential-files-stolen/",
   "The420 Cyber News India:https://the420.in/teamviewer-issues-emergency-security-update-over-critical-remote-access-vulnerability/",
   "The420 Cyber News India:https://the420.in/adani-plans-%e2%82%b91-lakh-crore-telangana-data-centre-investment-targets-1-5-gw-capacity/",
@@ -498,5 +492,11 @@
   "SecurityWeek:https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/"
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
+  "SecurityWeek:https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+  "The420 Cyber News India:https://the420.in/rejecting-insurance-claim-proves-costly-for-icici-prudential-life-insurance-forced-to-pay-woman-%e2%82%b91-45-crore/",
+  "The420 Cyber News India:https://the420.in/bihar-police-probe-reveals-dark-web-trade-in-hacking-tools-among-cyber-criminals/",
+  "The Hacker News:https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+  "Security Affairs:https://securityaffairs.com/205175/hacking/apache-http-server-2-4-72-fixes-critical-flaw-and-13-additional-vulnerabilities.html",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/"
 ]
