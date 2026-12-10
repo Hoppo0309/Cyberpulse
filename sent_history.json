@@ -1,10 +1,4 @@
 [
-  "The420 Cyber News India:https://the420.in/microsoft-exchange-zero-day-email-vulnerability/",
-  "The420 Cyber News India:https://the420.in/anything-ai-app-builder-platform-shutdown/",
-  "GBHackers InfoSec:https://gbhackers.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/",
-  "GBHackers InfoSec:https://gbhackers.com/telegram-rce-vulnerability/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
-  "The420 Cyber News India:https://the420.in/moore-threads-china-ai-gpu-cluster/",
   "The420 Cyber News India:https://the420.in/forged-cabinet-secretary-letter-fake-ed-file-used-in-rs-40-83-crore-assam-scam/",
   "The Hacker News:https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
   "The Hacker News:https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/critical-fortinet-fortimanager-vulnerability/",
   "The Register Security:https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752",
   "SecurityWeek:https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33598"
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33598",
+  "GBHackers InfoSec:https://gbhackers.com/critical-papercut-ng-mf-vulnerabilities/",
+  "GBHackers InfoSec:https://gbhackers.com/14-apache-http-server-vulnerabilities/",
+  "SecurityWeek:https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+  "GBHackers InfoSec:https://gbhackers.com/vip-keylogger-deployment/",
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+  "GBHackers InfoSec:https://gbhackers.com/microsoft-365-phishing-trap/"
 ]
