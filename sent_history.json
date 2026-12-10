@@ -1,10 +1,4 @@
 [
-  "SecurityWeek:https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
-  "Cloudflare Security:https://blog.cloudflare.com/project-quantum-leap/",
-  "The Hacker News:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
   "Dark Reading:https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33584",
   "The Hacker News:https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
   "The Hacker News:https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
   "The Hacker News:https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-  "The420 Cyber News India:https://the420.in/rbi-panel-sets-2029-deadline-for-banks-to-adopt-quantum-safe-security-systems/"
+  "The420 Cyber News India:https://the420.in/rbi-panel-sets-2029-deadline-for-banks-to-adopt-quantum-safe-security-systems/",
+  "Security Affairs:https://securityaffairs.com/205197/hacking/fortinet-fixes-critical-fortimanager-flaw-exploited-in-the-wild.html",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33600",
+  "The420 Cyber News India:https://the420.in/centre-relaxes-whatsapp-sim-binding-rules-drops-january-1-cutoff/",
+  "The Register Security:https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+  "The Hacker News:https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
 ]
