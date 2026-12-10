@@ -1,10 +1,4 @@
 [
-  "The Register Security:https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
-  "The Hacker News:https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
-  "The Register Security:https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
-  "The Register Security:https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
   "The Register Security:https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33582",
   "The Register Security:https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385",
@@ -498,5 +492,11 @@
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
   "The420 Cyber News India:https://the420.in/nestle-confirms-consumer-and-employee-data-breach-after-ransom-threat/",
   "The420 Cyber News India:https://the420.in/government-defers-january-2027-deadline-for-sim-binding-rules-on-messaging-apps/",
-  "The Register Security:https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077"
+  "The Register Security:https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
+  "The420 Cyber News India:https://the420.in/apache-patches-critical-security-flaw-that-could-let-hackers-hijack-servers/",
+  "The420 Cyber News India:https://the420.in/cisco-warns-of-third-email-security-flaw-under-active-cyberattack/",
+  "The420 Cyber News India:https://the420.in/britain-unveils-draft-ai-safety-standards-ahead-of-g20-summit/",
+  "The420 Cyber News India:https://the420.in/rbi-issues-ai-guidelines-seeks-human-oversight-of-banking-decisions/",
+  "The420 Cyber News India:https://the420.in/us-cyber-agency-orders-urgent-linux-patching-following-ai-assisted-attacks/",
+  "The420 Cyber News India:https://the420.in/f5-patches-two-exploited-flaws-targeting-network-and-ai-security-products/"
 ]
