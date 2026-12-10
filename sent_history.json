@@ -1,9 +1,4 @@
 [
-  "GBHackers InfoSec:https://gbhackers.com/appviewx-strengthens-leadership-team-following-year-of-growth-and-product-expansion/",
-  "SecurityWeek:https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-  "The Hacker News:https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
   "The Hacker News:https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
   "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
   "The Hacker News:https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
@@ -498,5 +493,10 @@
   "The Hacker News:https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
   "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
   "The Hacker News:https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-  "The Hacker News:https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+  "The Hacker News:https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+  "GBHackers InfoSec:https://gbhackers.com/critical-cisco-secure-email-gateway-vulnerability/",
+  "SecurityWeek:https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/"
 ]
