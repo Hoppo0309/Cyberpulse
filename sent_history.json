@@ -1,6 +1,4 @@
 [
-  "The420 Cyber News India:https://the420.in/thai-police-raid-three-suspected-cyber-scam-centres-in-chiang-mai-arrest-15-foreigners/",
-  "Security Affairs:https://securityaffairs.com/204803/ai/security-affairs-ai-cybersecurity-newsletter-round-11.html",
   "CISA Advisories (US):https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33578",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33570",
@@ -498,5 +496,7 @@
   "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
   "Security Affairs:https://securityaffairs.com/205120/hacking/attackers-target-critical-ivanti-itsm-vulnerability-after-disclosure.html",
   "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-  "SecurityWeek:https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/"
+  "SecurityWeek:https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+  "The Register Security:https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739"
 ]
