@@ -1,10 +1,4 @@
 [
-  "PortSwigger Web Security Research:https://portswigger.net/research/racing-past-https-first",
-  "The Register Security:https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463",
-  "The Hacker News:https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-  "The420 Cyber News India:https://the420.in/centre-mandates-15-percent-of-government-it-budgets-for-cybersecurity-spending/",
-  "The420 Cyber News India:https://the420.in/ex-punjab-dig-bhullar-faces-fresh-ed-charges-over-rs-36-66-crore-disproportionate-assets/",
-  "SecurityWeek:https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
   "The420 Cyber News India:https://the420.in/treasury-sanctions-companies-in-uk-moldova-and-hong-kong-for-moving-iranian-crude/",
   "SecurityWeek:https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/i4c-malicious-apk-cyber-fraud-crackdown/",
   "The420 Cyber News India:https://the420.in/first-detention-then-arrest-after-48-hours-high-court-cracks-down-on-gorakhpur-police-summons-ssp-orders-cctv-footage-to-be-preserved/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
-  "GBHackers InfoSec:https://gbhackers.com/god-mode-api-flaws-exposed-millions-of-passport/"
+  "GBHackers InfoSec:https://gbhackers.com/god-mode-api-flaws-exposed-millions-of-passport/",
+  "SecurityWeek:https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+  "The Register Security:https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+  "Hackaday Security Hacks:https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
+  "PortSwigger Web Security Research:https://portswigger.net/research/dom-invader-v3",
+  "The Hacker News:https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+  "The Hacker News:https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
 ]
