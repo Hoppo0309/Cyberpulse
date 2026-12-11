@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-  "SecurityWeek:https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-  "The Register Security:https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
   "The Register Security:https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
   "Dark Reading:https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
   "SecurityWeek:https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
@@ -498,5 +492,11 @@
   "Dark Reading:https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/",
   "SecurityWeek:https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33608"
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33608",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
 ]
