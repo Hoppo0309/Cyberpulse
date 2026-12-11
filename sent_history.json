@@ -1,10 +1,4 @@
 [
-  "SecurityWeek:https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
-  "GBHackers InfoSec:https://gbhackers.com/ai-agent-exploits-hex-pm-vulnerability/",
-  "GBHackers InfoSec:https://gbhackers.com/multiple-7-zip-vulnerabilities/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/",
-  "GBHackers InfoSec:https://gbhackers.com/fortra-license-reissuance-following-security-incident/",
-  "The Hacker News:https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
   "Security Affairs:https://securityaffairs.com/204955/security/teamviewer-fixes-maximum-severity-vulnerability-chain-allowing-remote-code-execution.html",
   "The420 Cyber News India:https://the420.in/cgst-officer-caught-red-handed-taking-rs-4-lakh-to-settle-tax-penalty-in-patna/",
   "The420 Cyber News India:https://the420.in/up-ats-uncovers-rs-2-15-crore-hawala-network-linked-to-turkish-national-in-greater-noida-probe/",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/pgadmin-4-discloses-14-vulnerabilities/",
   "GBHackers InfoSec:https://gbhackers.com/lattice-malware-attack/",
   "SecurityWeek:https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-  "The420 Cyber News India:https://the420.in/pentagon-us-cyber-command-network-breach/"
+  "The420 Cyber News India:https://the420.in/pentagon-us-cyber-command-network-breach/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/",
+  "The420 Cyber News India:https://the420.in/reliance-reaches-rs-16371-crore-settlement-with-centre-over-ongc-gas-claims/",
+  "The420 Cyber News India:https://the420.in/i4c-apk-fraud-network-49-arrested/",
+  "The420 Cyber News India:https://the420.in/madras-high-court-anbil-mahesh-bail-school-fraud/",
+  "The420 Cyber News India:https://the420.in/noida-gift-voucher-cyber-fraud/",
+  "The Hacker News:https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
 ]
