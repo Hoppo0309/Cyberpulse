@@ -1,9 +1,4 @@
 [
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-  "The Register Security:https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33572",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33574",
   "The Hacker News:https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
   "The Register Security:https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
@@ -498,5 +493,10 @@
   "Dark Reading:https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
   "Security Affairs:https://securityaffairs.com/205204/data-breach/nestle-confirms-data-breach-after-two-hacking-groups-claim-to-have-stolen-nearly-one-million-records.html",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33604",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33602"
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33602",
+  "The420 Cyber News India:https://the420.in/i4c-arrests-49-suspects-in-eight-state-crackdown-on-fake-apk-cyber-fraud-networks/",
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+  "The420 Cyber News India:https://the420.in/lawyers-dispute-rs-858-crore-fee-split-after-anthropics-rs-12750-crore-copyright-settlement/",
+  "The420 Cyber News India:https://the420.in/trump-signs-executive-order-urging-states-to-try-violent-juvenile-offenders-as-adults/",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33606"
 ]
