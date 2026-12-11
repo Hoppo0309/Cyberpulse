@@ -1,6 +1,4 @@
 [
-  "Dark Reading:https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
   "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
   "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
   "The420 Cyber News India:https://the420.in/real-estate-developer-arrested-in-chennai-over-rs-22-50-crore-land-fraud-case/",
@@ -498,5 +496,7 @@
   "Dark Reading:https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
   "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
   "Dark Reading:https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-  "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228"
+  "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+  "The Register Security:https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
 ]
