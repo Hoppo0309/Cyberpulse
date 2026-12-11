@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
@@ -498,5 +492,11 @@
   "The Register Security:https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
   "SecurityWeek:https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
   "SecurityWeek:https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-  "SecurityWeek:https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+  "SecurityWeek:https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+  "The420 Cyber News India:https://the420.in/man-posing-as-nhai-director-general-arrested-at-gaya-junction-in-multi-crore-fraud-case/",
+  "The420 Cyber News India:https://the420.in/maharashtra-cyber-arrests-20-year-old-kerala-student-for-selling-3-75-lakh-sbi-customer-records-on-dark-web/",
+  "Dark Reading:https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/",
+  "SecurityWeek:https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33608"
 ]
